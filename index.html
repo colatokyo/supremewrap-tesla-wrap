@@ -111,7 +111,7 @@ nav.top a:hover{color:var(--silver-hi)}
 .hero-note{margin-top:18px;font-size:12.5px;color:var(--muted)}
 
 /* Sections */
-section{padding:64px 0}
+section{padding:64px 0;scroll-margin-top:84px}
 section.alt{background:linear-gradient(180deg,rgba(255,255,255,.018),rgba(255,255,255,0));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .sec-head{margin-bottom:30px;max-width:760px}
 .sec-num{font-size:12px;font-weight:700;letter-spacing:.2em;color:var(--amber);margin:0 0 10px}
@@ -213,15 +213,18 @@ dl.nap-list dd a{text-decoration:underline;text-decoration-color:rgba(226,166,61
   padding:18px 20px;border-radius:14px;border:1px solid var(--line);background:var(--panel);
   font-weight:700;color:var(--silver-hi);font-size:15px;transition:border-color .15s ease,background .15s ease;
 }
-.linkcards a span{display:block;font-weight:500;font-size:12.5px;color:var(--muted);margin-top:3px;letter-spacing:0}
+.linkcards .lk{flex:1;min-width:0}
+.linkcards .lk b{display:block;font-weight:700;color:var(--silver-hi)}
+.linkcards .lk span{display:block;font-weight:500;font-size:12.5px;color:var(--muted);margin-top:3px;letter-spacing:0}
 .linkcards a::after{content:"→";color:var(--amber);font-size:18px;flex:none}
-.linkcards a:hover{border-color:rgba(226,166,61,.55);background:var(--panel-2);color:var(--amber-hi)}
+.linkcards a:hover{border-color:rgba(226,166,61,.55);background:var(--panel-2)}
+.linkcards a:hover .lk b{color:var(--amber-hi)}
 
 /* Footer */
 footer.site{border-top:1px solid var(--line);padding:36px 0 48px;color:var(--muted);font-size:13px;background:rgba(0,0,0,.25)}
 footer.site .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px}
 footer.site b{color:var(--silver)}
-footer.site a{color:var(--silver-dim);border-bottom:1px solid var(--line-strong)}
+footer.site a{color:var(--silver-dim);text-decoration:underline;text-decoration-color:rgba(201,209,220,.3);text-underline-offset:3px}
 footer.site a:hover{color:var(--amber-hi)}
 .foot-links{display:flex;flex-wrap:wrap;gap:16px}
 .foot-note{margin-top:14px;line-height:1.8}
@@ -721,11 +724,11 @@ footer.site a:hover{color:var(--amber-hi)}
       <div>
         <p class="sec-num" style="margin-bottom:10px">바로 가기</p>
         <ul class="linkcards">
-          <li><a href="https://supremewrap.co.kr/">슈프림랩 홈페이지<span>PPF·랩핑·신차패키지·보험처리 전체 안내</span></a></li>
-          <li><a href="https://supremewrap.co.kr/tesla-wrap/">테슬라 커스텀 랩 스튜디오<span>무료 웹 도구 · 1024×1024 PNG 제작</span></a></li>
-          <li><a href="https://supremewrap.co.kr/service/matte-ppf/">무광 PPF 안내<span>유광과의 차이, 테슬라 시공 사례, 관리법</span></a></li>
-          <li><a href="https://supremewrap.co.kr/cases/tesla/">테슬라 시공 사례<span>모델Y 주니퍼·모델S 실제 시공 사진</span></a></li>
-          <li><a href="https://supremewrap.co.kr/quote/">견적 계산기<span>차종과 시공만 고르면 예상 금액과 일수</span></a></li>
+          <li><a href="https://supremewrap.co.kr/"><span class="lk"><b>슈프림랩 홈페이지</b><span>PPF·랩핑·신차패키지·보험처리 전체 안내</span></span></a></li>
+          <li><a href="https://supremewrap.co.kr/tesla-wrap/"><span class="lk"><b>테슬라 커스텀 랩 스튜디오</b><span>무료 웹 도구 · 1024×1024 PNG 제작</span></span></a></li>
+          <li><a href="https://supremewrap.co.kr/service/matte-ppf/"><span class="lk"><b>무광 PPF 안내</b><span>유광과의 차이, 테슬라 시공 사례, 관리법</span></span></a></li>
+          <li><a href="https://supremewrap.co.kr/cases/tesla/"><span class="lk"><b>테슬라 시공 사례</b><span>모델Y 주니퍼·모델S 실제 시공 사진</span></span></a></li>
+          <li><a href="https://supremewrap.co.kr/quote/"><span class="lk"><b>견적 계산기</b><span>차종과 시공만 고르면 예상 금액과 일수</span></span></a></li>
         </ul>
       </div>
     </div>
